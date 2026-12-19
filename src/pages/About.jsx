@@ -12,7 +12,7 @@ export default function About() {
     <div className="container section" ref={scopeRef}>
       <div className="about__hero">
         <img
-          src="/public/pildid/marily.jpg"
+          src="/pildid/marily.jpg"
           alt={t("about.photoAlt")}
           className="about__photo"
           data-reveal
