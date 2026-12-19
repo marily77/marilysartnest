@@ -113,6 +113,8 @@ export const artworks = [
   { id: "segatehnika-1", title: "Red Riding Hood", titleEn: "Red Riding Hood", category: "segatehnika", medium: "Erinevad riidematerjalid ja akrüül", year: 2025, img: "/pildid/punakas.jpg" },
   { id: "segatehnika-2", title: "Thumbelina", titleEn: "Thumbelina", category: "segatehnika", medium: "Erinevad riidematerjalid ja akrüül", year: 2024, img: "/pildid/portaalid.jpg" },
   { id: "segatehnika-3", title: "Purple 1", titleEn: "Purple 1", category: "segatehnika", medium: "Kollaaž ja akrüül", year: 2025, img: "/pildid/lilla.jpg" },
+  { id: "segatehnika-3", title: "Midday amoebas", titleEn: "Midday amoebas", category: "segatehnika", medium: "Kollaaž ja akrüül", year: 2026, img: "/pildid/amob.jpg" },
+
 ];
 
 export const featured = artworks.filter((_, i) => i % 4 === 0).slice(0, 4);
