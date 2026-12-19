@@ -61,7 +61,7 @@ export default function Sidebar() {
       <aside className={"sidebar" + (open ? " sidebar--open" : "")}>
         <NavLink to="/" className="sidebar__brand" onClick={close}>
           <img
-            src="/public/t.svg"
+            src="/t.svg"
             alt="Marily's Art Nest"
             className="sidebar__logo"
           />
